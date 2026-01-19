@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Alpha (α) Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Temperature Coefficient (α) Calculator</h2>
+
+    <label>Temperature (T)</label>
+    <input type="number" id="T" step="any">
+
+    <label>Reference Temperature (Tref)</label>
+    <input type="number" id="Tref" step="any">
+
+    <label>Reference Resistance (Rref)</label>
+    <input type="number" id="Rref" step="any">
+
+    <label>Measured Resistance (R)</label>
+    <input type="number" id="R" step="any">
+
+    <button onclick="calculateAlpha()">Calculate α</button>
+
+    <div class="result" id="result">
+      α = —
+    </div>
+
+    <div class="formula">
+      R = R<sub>ref</sub>[1 + α(T − T<sub>ref</sub>)]
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
